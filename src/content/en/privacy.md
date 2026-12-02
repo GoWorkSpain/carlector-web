@@ -52,11 +52,12 @@ You can withdraw the permission in your phone settings at any time. Earlier capt
 
 ## 6. What other people see
 
-What others see depends on your profile visibility. Your profile starts private. After your first confirmed capture we ask whether you want it public or private, and you can change it at any time from your profile. If it is public or friends only, your confirmed captures with a location appear on the community map.
+What others see depends on your profile visibility. Your profile starts as "Friends only": your stats and captures are seen only by people you accept as friends. After your first confirmed capture we ask whether you want it public, friends only or private, and you can change it at any time from your profile. If it is public or friends only, your confirmed captures with a location appear on the community map, for everyone or only for your friends.
 
 | Information | Public profile | Friends only | Private |
 | --- | --- | --- | --- |
 | Display name, username and avatar | Everyone | Everyone | Everyone |
+| Appearing in collector search | By name or username | By name or username | Only your friends, or someone searching your exact @username |
 | Stats, captured cars and latest captures, without location | Everyone | Friends only | Nobody |
 | Captures on the community map: your name, avatar, car, date and approximate location | Everyone | Friends only | Nobody |
 

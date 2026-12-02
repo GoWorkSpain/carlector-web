@@ -52,11 +52,12 @@ Puedes retirar el permiso en los ajustes del móvil en cualquier momento. Las ca
 
 ## 6. Qué ven otras personas
 
-Lo que ven los demás depende de la visibilidad de tu perfil. Tu perfil empieza siendo privado. Tras tu primera captura confirmada te preguntamos si quieres que sea público o privado, y puedes cambiarlo cuando quieras desde tu perfil. Si es público o solo para amigos, tus capturas confirmadas con ubicación aparecen en el mapa de la comunidad.
+Lo que ven los demás depende de la visibilidad de tu perfil. Tu perfil empieza en «Solo amigos»: tus estadísticas y tus capturas solo las ven las personas que aceptes como amigos. Tras tu primera captura confirmada te preguntamos si lo quieres público, solo para amigos o privado, y puedes cambiarlo cuando quieras desde tu perfil. Si es público o solo para amigos, tus capturas confirmadas con ubicación aparecen en el mapa de la comunidad, para todos o solo para tus amigos.
 
 | Información | Perfil público | Solo amigos | Privado |
 | --- | --- | --- | --- |
 | Nombre visible, nombre de usuario y avatar | Todos | Todos | Todos |
+| Aparecer en la búsqueda de coleccionistas | Por nombre o usuario | Por nombre o usuario | Solo tus amigos o quien busque tu @usuario exacto |
 | Estadísticas, coches capturados y últimas capturas, sin ubicación | Todos | Solo amigos | Nadie |
 | Capturas en el mapa de la comunidad: tu nombre, avatar, coche, fecha y ubicación aproximada | Todos | Solo amigos | Nadie |
 
