@@ -46,24 +46,25 @@ Location is optional. We ask for it when you scan, only while the app is open, a
 
 We store the exact location of each capture. Only you and authorised members of our team, when they review a capture, can see it.
 
-The community map never shows the exact location: it is rounded to a grid of about 100 metres. Even so, a capture made near your home can hint at the area where you live.
+The community map never shows the exact location. Your friends see each capture at once, rounded to an area of about 100 metres. Other players see it later (currently one hour later) and only as an area that is larger the rarer the car is (currently from about 100 metres to about 2 kilometres), so the map does not point to where a valuable car is. Even so, a capture made near your home can hint at the area where you live: you can hide it from your history.
 
 You can withdraw the permission in your phone settings at any time. Earlier captures keep their location until you delete them from your history or delete your account.
 
 ## 6. What other people see
 
-What others see depends on your profile visibility. Your profile starts as "Friends only": your stats and captures are seen only by people you accept as friends. After your first confirmed capture we ask whether you want it public, friends only or private, and you can change it at any time from your profile. If it is public or friends only, your confirmed captures with a location appear on the community map, for everyone or only for your friends.
+What others see depends on your profile visibility. Your profile starts as "Friends only". After your first confirmed capture we ask whether you want it public, friends only or private, and you can change it at any time from your profile. Unless your profile is private, your confirmed captures with a location appear on the community map: with your name for your friends (and for everyone if your profile is public) and without your name for everyone else, with the delay and area explained in section 5.
 
 | Information | Public profile | Friends only | Private |
 | --- | --- | --- | --- |
 | Display name, username and avatar | Everyone | Everyone | Everyone |
 | Appearing in collector search | By name or username | By name or username | Only your friends, or someone searching your exact @username |
 | Stats, captured cars and latest captures, without location | Everyone | Friends only | Nobody |
-| Captures on the community map: your name, avatar, car, date and approximate location | Everyone | Friends only | Nobody |
+| Captures on the community map: car, date and approximate area | Everyone | Everyone (non-friends later and as a wider area) | Nobody |
+| Your name and avatar on those captures | Everyone | Friends only | Nobody |
 
 You can hide or delete each capture from your history. People you have blocked do not see your captures in the community.
 
-Your friends may get a notification when you capture a car, unless your profile is private. Legendary captures are announced to other users, and your name only appears if your profile is public.
+Your friends may get a notification when you capture a car, unless your profile is private. Legendary captures are announced to other users once they appear on the community map, and your name only appears if your profile is public.
 
 ## 7. Providers and transfers
 

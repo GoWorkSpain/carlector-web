@@ -46,24 +46,25 @@ La ubicación es opcional. La pedimos al escanear, solo con la app abierta, y nu
 
 Guardamos la ubicación exacta de cada captura. Solo pueden verla tú y las personas autorizadas de nuestro equipo cuando revisan una captura.
 
-En el mapa de la comunidad nunca aparece la ubicación exacta: se aproxima a una cuadrícula de unos 100 metros. Aun así, una captura hecha cerca de tu casa puede dar una pista de la zona donde vives.
+En el mapa de la comunidad nunca aparece la ubicación exacta. Tus amigos ven cada captura al momento, aproximada a una zona de unos 100 metros. El resto de jugadores la ve más tarde (ahora, una hora después) y solo como una zona, más amplia cuanto más raro es el coche (ahora, de unos 100 metros a unos 2 kilómetros), para no señalar dónde está un coche valioso. Aun así, una captura hecha cerca de tu casa puede dar una pista de la zona donde vives: puedes ocultarla desde tu historial.
 
 Puedes retirar el permiso en los ajustes del móvil en cualquier momento. Las capturas anteriores conservarán su ubicación hasta que las borres desde tu historial o elimines la cuenta.
 
 ## 6. Qué ven otras personas
 
-Lo que ven los demás depende de la visibilidad de tu perfil. Tu perfil empieza en «Solo amigos»: tus estadísticas y tus capturas solo las ven las personas que aceptes como amigos. Tras tu primera captura confirmada te preguntamos si lo quieres público, solo para amigos o privado, y puedes cambiarlo cuando quieras desde tu perfil. Si es público o solo para amigos, tus capturas confirmadas con ubicación aparecen en el mapa de la comunidad, para todos o solo para tus amigos.
+Lo que ven los demás depende de la visibilidad de tu perfil. Tu perfil empieza en «Solo amigos». Tras tu primera captura confirmada te preguntamos si lo quieres público, solo para amigos o privado, y puedes cambiarlo cuando quieras desde tu perfil. Salvo que tu perfil sea privado, tus capturas confirmadas con ubicación aparecen en el mapa de la comunidad: con tu nombre para tus amigos (y para todos si tu perfil es público) y sin tu nombre para el resto, con el retraso y la zona que explica el apartado 5.
 
 | Información | Perfil público | Solo amigos | Privado |
 | --- | --- | --- | --- |
 | Nombre visible, nombre de usuario y avatar | Todos | Todos | Todos |
 | Aparecer en la búsqueda de coleccionistas | Por nombre o usuario | Por nombre o usuario | Solo tus amigos o quien busque tu @usuario exacto |
 | Estadísticas, coches capturados y últimas capturas, sin ubicación | Todos | Solo amigos | Nadie |
-| Capturas en el mapa de la comunidad: tu nombre, avatar, coche, fecha y ubicación aproximada | Todos | Solo amigos | Nadie |
+| Capturas en el mapa de la comunidad: coche, fecha y zona aproximada | Todos | Todos (quien no es tu amigo, más tarde y en una zona más amplia) | Nadie |
+| Tu nombre y avatar en esas capturas | Todos | Solo amigos | Nadie |
 
 Puedes ocultar o borrar cada captura desde tu historial. Las personas que hayas bloqueado no ven tus capturas en la comunidad.
 
-Tus amigos pueden recibir un aviso cuando capturas un coche, salvo que tu perfil sea privado. Las capturas legendarias se avisan a otros usuarios, y tu nombre solo aparece si tu perfil es público.
+Tus amigos pueden recibir un aviso cuando capturas un coche, salvo que tu perfil sea privado. Las capturas legendarias se avisan al resto de usuarios cuando ya aparecen en el mapa de la comunidad, y tu nombre solo aparece si tu perfil es público.
 
 ## 7. Proveedores y transferencias
 
