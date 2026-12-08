@@ -23,6 +23,7 @@ const LANGS = {
     translationNote: "",
     homeTitle: "Carlector · Caza coches especiales",
     homeDescription: "Caza coches especiales por la calle y colecciona la carta de cada modelo.",
+    inviteTitle: "Te han invitado a Carlector",
     rights: "Mercorent Solutions SL",
   },
   en: {
@@ -34,6 +35,7 @@ const LANGS = {
     translationNote: "This is a translation of the Spanish text. If they differ, the Spanish version prevails.",
     homeTitle: "Carlector · Spot special cars",
     homeDescription: "Spot special cars on the street and collect a card for every model.",
+    inviteTitle: "You're invited to Carlector",
     rights: "Mercorent Solutions SL",
   },
 };
@@ -170,10 +172,13 @@ for (const lang of Object.keys(LANGS)) {
   }
   const home = readFileSync(join(root, "src", "content", lang, "home.html"), "utf8");
   write(`${t.prefix}/`, layout({ lang, path: "/", title: t.homeTitle, description: t.homeDescription, body: home, bodyClass: "home" }));
+  // Friend invitations shared from the app: /add/?u=<username> (assets/add.js fills in the name).
+  const invite = readFileSync(join(root, "src", "content", lang, "add.html"), "utf8");
+  write(`${t.prefix}/add/`, layout({ lang, path: "/add/", title: t.inviteTitle, description: t.homeDescription, body: invite, bodyClass: "home" }));
 }
 
 writeFileSync(
   join(out, "404.html"),
   layout({ lang: "es", path: "/", title: "Carlector", description: LANGS.es.homeDescription, body: '<article class="doc"><h1>Página no encontrada</h1><p>Esta página no existe. <a href="/">Ir al inicio</a> · <a href="/en/">Home</a></p></article>' }),
 );
-console.log("Built", PAGES.length * 2 + 3, "pages into docs/");
+console.log("Built", PAGES.length * 2 + 5, "pages into docs/");
