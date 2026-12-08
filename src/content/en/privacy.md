@@ -16,7 +16,7 @@ We only use the data needed for your account, scanning, your collection and the 
 | Scan photos: up to 3 per scan, a crop of the first one and the light the camera measured | Identifying the car and checking it is real, not a photo of a screen | Contract | We do not keep them (section 3) |
 | Scan result: make, model, version, colour, lettering detected, confidence of the analysis, date and status | Creating your capture and, if needed, reviewing it | Contract | Until you delete your account |
 | Location: latitude, longitude, accuracy and time | Saving where you saw the car and showing it on maps | Consent | Until you delete your account |
-| Collection and use: cars discovered, favourites, scans you make, use of the free trial, gifted scans, completed challenges and album badges | Showing your progress and applying the limits | Contract | Until you delete your account |
+| Collection and use: cars discovered, favourites, scans you make, use of the free trial, gifted scans, completed challenges and album badges | Showing your progress, working out your ranking points and applying the limits | Contract | Until you delete your account |
 | Social activity: friendships, requests, blocks and profile visibility | Making the social features work | Contract | Until you delete your account |
 | Notifications: push identifier, platform, preferences and history | Sending you the notifications you have turned on | Contract | Until you delete your account or turn off the device |
 | Subscription: user identifier, product, status and dates. We never receive card details | Giving you access to Scanner | Contract and legal obligation | While it lasts, and then 6 years for accounting obligations |
@@ -61,6 +61,9 @@ What others see depends on your profile visibility. Your profile starts as "Frie
 | Stats, captured cars and latest captures, without location | Everyone | Friends only | Nobody |
 | Captures on the community map: car, date and approximate area | Everyone | Everyone (non-friends later and as a wider area) | Nobody |
 | Your name and avatar on those captures | Everyone | Friends only | Nobody |
+| Your place and points in the ranking, with their breakdown by rarity and challenges | Everyone | Your friends. Everyone else only sees your points and number of cars, without your name, as an "Anonymous carlector" | Nobody |
+
+The ranking adds points for each car model you capture, according to its rarity, extra points if you are the first person in the community to find it, and points for each weekly challenge you complete. There is a friends ranking and a global one, for the month and for all time. People you have blocked, and people who have blocked you, do not see you in the ranking.
 
 You can hide or delete each capture from your history. People you have blocked do not see your captures in the community.
 

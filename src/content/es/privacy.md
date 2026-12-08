@@ -16,7 +16,7 @@ Solo tratamos los datos necesarios para que funcionen la cuenta, el escaneo, la 
 | Fotos del escaneo: hasta 3 por escaneo, un recorte de la primera y la luz que midió la cámara | Identificar el coche y comprobar que es real, no una foto de una pantalla | Contrato | No las guardamos (sección 3) |
 | Resultado del escaneo: marca, modelo, versión, color, letras detectadas, confianza del análisis, fecha y estado | Crear tu captura y, si hace falta, revisarla | Contrato | Hasta que borres la cuenta |
 | Ubicación: latitud, longitud, precisión y hora | Guardar dónde viste el coche y mostrarlo en mapas | Consentimiento | Hasta que borres la cuenta |
-| Colección y uso: coches descubiertos, favoritos, escaneos que haces, uso de la prueba gratis, escaneos regalados, retos completados e insignias de álbumes | Mostrar tu progreso y aplicar los límites | Contrato | Hasta que borres la cuenta |
+| Colección y uso: coches descubiertos, favoritos, escaneos que haces, uso de la prueba gratis, escaneos regalados, retos completados e insignias de álbumes | Mostrar tu progreso, calcular tus puntos del ranking y aplicar los límites | Contrato | Hasta que borres la cuenta |
 | Actividad social: amistades, solicitudes, bloqueos y visibilidad del perfil | Hacer funcionar las funciones sociales | Contrato | Hasta que borres la cuenta |
 | Notificaciones: identificador push, plataforma, preferencias e historial | Enviarte los avisos que tengas activados | Contrato | Hasta que borres la cuenta o desactives el dispositivo |
 | Suscripción: identificador de usuario, producto, estado y fechas. No recibimos datos de tarjeta | Dar acceso a Scanner | Contrato y obligación legal | Mientras dure, y después 6 años por las obligaciones contables |
@@ -61,6 +61,9 @@ Lo que ven los demás depende de la visibilidad de tu perfil. Tu perfil empieza 
 | Estadísticas, coches capturados y últimas capturas, sin ubicación | Todos | Solo amigos | Nadie |
 | Capturas en el mapa de la comunidad: coche, fecha y zona aproximada | Todos | Todos (quien no es tu amigo, más tarde y en una zona más amplia) | Nadie |
 | Tu nombre y avatar en esas capturas | Todos | Solo amigos | Nadie |
+| Tu puesto y tus puntos en el ranking, con su desglose por rareza y por retos | Todos | Tus amigos. El resto solo ve tus puntos y tu número de coches, sin tu nombre, como «Carlector anónimo» | Nadie |
+
+El ranking suma puntos por cada modelo de coche que capturas, según su rareza, un extra si eres la primera persona de la comunidad en encontrarlo y puntos por cada reto semanal que completas. Hay un ranking de amigos y otro global, del mes y de siempre. Las personas que hayas bloqueado, y las que te hayan bloqueado, no te ven en el ranking.
 
 Puedes ocultar o borrar cada captura desde tu historial. Las personas que hayas bloqueado no ven tus capturas en la comunidad.
 
