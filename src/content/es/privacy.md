@@ -30,6 +30,8 @@ En tu móvil guardamos la sesión, el idioma y el tema de la app. No usamos publ
 
 No guardamos tus fotos en nuestra plataforma. Las usamos solo durante el análisis y después conservamos únicamente el resultado.
 
+Si escaneas sin conexión, las fotos esperan dentro de la app, en tu móvil, hasta que se pueden enviar. Se borran en cuanto se analizan o, si no se han podido enviar, a los 7 días.
+
 Para identificar el coche, enviamos las fotos, el recorte y la luz medida a Google a través de su servicio Gemini. Google no las usa para mejorar sus productos, pero conserva la petición y la respuesta hasta 55 días para detectar abusos.
 
 Intenta que en la foto salga solo el coche. Si aparecen personas o matrículas, esa imagen también pasará por el análisis.

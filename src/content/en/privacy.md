@@ -30,6 +30,8 @@ On your phone we store your session, language and app theme. We use no advertisi
 
 We do not keep your photos on our platform. We only use them during the analysis and afterwards keep just the result.
 
+If you scan without a connection, the photos wait inside the app, on your phone, until they can be sent. They are deleted as soon as they are analysed or, if they could not be sent, after 7 days.
+
 To identify the car, we send the photos, the crop and the measured light to Google through its Gemini service. Google does not use them to improve its products, but keeps the request and the response for up to 55 days to detect abuse.
 
 Try to make the photo show only the car. If people or number plates appear, that image goes through the analysis too.
